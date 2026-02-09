@@ -1,0 +1,21 @@
+{
+  "name": "webdev-2-kruk",
+  "version": "1.0.0",
+  "description": "Задание выполняется в ветке `wip` в форке `webdev-lab2-{ваша_фамилия}`",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/41ISR/webdev-2-kruk.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/41ISR/webdev-2-kruk/issues"
+  },
+  "homepage": "https://github.com/41ISR/webdev-2-kruk#readme"
+}
