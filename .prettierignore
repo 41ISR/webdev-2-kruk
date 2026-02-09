@@ -1,0 +1,4 @@
+node_modules
+dist
+build
+*.min.jsnpm i live-server -D
